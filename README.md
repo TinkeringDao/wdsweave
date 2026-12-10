@@ -55,4 +55,4 @@ bash -n scripts/flash-deco-openwrt.sh
 ## 4. License & Legal
 
 Licensed under the [MIT License](LICENSE).
-Independent, non-commercial open-source project not affiliated with TP-Link, Qualcomm, or the OpenWrt Project (see [`LEGAL.md`](LEGAL.md) and [`SECURITY.md`](SECURITY.md) for statutory router interoperability under `§ 73 Abs. 1 TKG` / `37 C.F.R. § 201.40(b)(12)`, regional RF/DFS regulations, and AS IS warranty disclaimers).
+Independent, non-commercial open-source project not affiliated with TP-Link, Qualcomm, or the OpenWrt Project (see [`LEGAL.md`](LEGAL.md) and [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md) for statutory router interoperability under `§ 73 Abs. 1 TKG` / `37 C.F.R. § 201.40(b)(12)`, regional RF/DFS regulations, and AS IS warranty disclaimers).
